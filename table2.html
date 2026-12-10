@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de tabla</title>
+</head>
+<body>
+    <h1>Etiqueta table</h1>
+
+<h3>¿Para qué sirve?</h3>
+
+<p>
+La etiqueta table sirve para crear tablas en HTML.
+Permite organizar información en filas y columnas,
+facilitando la lectura de los datos.
+</p>
+
+<h3>Sintaxis básica</h3>
+
+<pre>
+<p>
+&lt;table&gt;
+  &lt;caption&gt;Título o descripción de la tabla&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Encabezado 1&lt;/th&gt;
+      &lt;th&gt;Encabezado 2&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Dato 1&lt;/td&gt;
+      &lt;td&gt;Dato 2&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+  &lt;tfoot&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Pie 1&lt;/td&gt;
+      &lt;td&gt;Pie 2&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tfoot&gt;
+&lt;/table&gt;
+</p>
+<h3>Explicación de las etiquetas</h3>
+
+<ul>
+• &lt:caption&gt;: Título o descripción opcional, colocado justo al inicio de &lt:table&gt;.
+• &lt:thead&gt;: Agrupa las filas de encabezado.
+• &lt:tbody&gt;: Agrupa las filas con el contenido principal.
+• &lt:tfoot&gt;: Agrupa las filas de pie o resumen.
+• &lt:tr&gt; (Table Row): Define una fila horizontal.
+• &lt:th&gt; (Table Header): Define una celda de encabezado (suele mostrarse en negrita y centrada por defecto).
+• &lt:td&gt; (Table Data): Define una celda de datos estándar.
+• &lt:colgroup&gt; y &lt:col&gt;: Permiten agrupar y aplicar propiedades a columnas concretas.
+</ul>
+
+<h3>Notas de uso y buenas prácticas</h3>
+
+• Usa &lt;table &gt; solo para datos tabulares, no para maquetar el diseño general de una página.
+• Controla bordes, colores, tamaños y alineación con CSS, ya que atributos antiguos en &lt;table&gt; como border, align o bgcolor están obsoletos en HTML5.
+• Para combinar celdas, se usan los atributos colspan (expandir columnas) y rowspan (expandir filas) en &lt;th&gt; o &lt;td&gt;.&lt;/p&gt;
+</head>
+<body>
+
+    <h1>Lista de alumnos</h1>
+      <table border="2px">
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Curso</th>
+        </tr>
+        <tr>
+            <td>Ana</td>
+            <td>20</td>
+            <td>HTML</td>
+        </tr>
+        <tr>
+            <td>Carlos</td>
+            <td>22</td>
+            <td>CSS</td>
+        </tr>
+    </table>
+
+</body>
+</html>
