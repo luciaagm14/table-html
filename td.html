@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejemplo de tabla</title>
+</head>
+<body>
+
+<h2>Etiqueta td</h2>
+
+<h3>¿Para qué sirve?</h3>
+
+<p>
+La etiqueta td sirve para crear celdas de datos dentro de una tabla HTML.
+Permite introducir información en las filas y columnas de una tabla.
+</p>
+
+<h3>Sintaxis básica</h3>
+
+<pre>
+&lt;table&gt;
+    &lt;caption&gt;Título o descripción de la tabla&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Encabezado 1&lt;/th&gt;
+            &lt;th&gt;Encabezado 2&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Dato 1&lt;/td&gt;
+            &lt;td&gt;Dato 2&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Pie 1&lt;/td&gt;
+            &lt;td&gt;Pie 2&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;
+</pre>
+
+<h3>Explicación de las etiquetas</h3>
+
+<ul>
+    <li><b>table:</b> Contenedor general de toda la tabla.</li>
+    <li><b>caption:</b> Título o descripción de la tabla.</li>
+    <li><b>thead:</b> Agrupa las filas del encabezado.</li>
+    <li><b>tbody:</b> Agrupa las filas del contenido principal.</li>
+    <li><b>tfoot:</b> Agrupa las filas del pie o resumen.</li>
+    <li><b>tr:</b> Define una fila horizontal.</li>
+    <li><b>td:</b> Define una celda de datos estándar.</li>
+    <li><b>th:</b> Define una celda de encabezado.</li>
+</ul>
+
+<h3>Notas de uso y buenas prácticas</h3>
+
+<ul>
+    <li>Usa <b>td</b> para introducir datos en las celdas de una tabla.</li>
+    <li>Las etiquetas td siempre se colocan dentro de una etiqueta tr.</li>
+    <li>Utiliza th para los encabezados de la tabla.</li>
+    <li>Controla los bordes, colores, tamaños y alineación con CSS.</li>
+    <li>Para combinar celdas se utilizan los atributos colspan y rowspan.</li>
+</ul>
+
+<h3>Ejemplo: tabla de alumnos</h3>
+
+<table border="2px">
+    <tr>
+        <th>Nombre</th>
+        <th>Edad</th>
+        <th>Curso</th>
+    </tr>
+    <tr>
+        <td>Ana</td>
+        <td>20</td>
+        <td>HTML</td>
+    </tr>
+    <tr>
+        <td>Carlos</td>
+        <td>22</td>
+        <td>CSS</td>
+    </tr>
+</table>
+
+</body>
+</html>
