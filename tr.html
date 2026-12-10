@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de TR</title>
+</head>
+<body>
+    <h1>Etiqueta tr</h1>
+
+<h3>¿Para qué sirve?</h3>
+
+<p>
+La etiqueta <tr> (Table Row) sirve para crear una fila horizontal dentro de una tabla HTML.
+  Se utiliza dentro de la etiqueta <table> y permite organizar la información en filas, 
+  introduciendo dentro de ella las celdas correspondientes mediante las etiquetas <td> o <th>.
+  Cada etiqueta <tr> representa una fila diferente de la tabla.
+</p>
+
+<h3>Sintaxis básica</h3>
+<p><pre>
+&lt;table&gt;
+    &lt;caption&gt;Título o descripción de la tabla&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Encabezado 1&lt;/th&gt;
+            &lt;th&gt;Encabezado 2&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Dato 1&lt;/td&gt;
+            &lt;td&gt;Dato 2&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Dato 3&lt;/td&gt;
+            &lt;td&gt;Dato 4&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Pie 1&lt;/td&gt;
+            &lt;td&gt;Pie 2&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;
+</pre></p>
+<h3>Explicación de las etiquetas</h3>
+
+<ul>
+    <li><b>tr:</b> Crea una fila horizontal dentro de la tabla.</li>
+    <li><b>th:</b> Define una celda de encabezado.</li>
+    <li><b>td:</b> Define una celda de datos estándar.</li>
+    <li><b>thead:</b> Agrupa las filas del encabezado.</li>
+    <li><b>tbody:</b> Agrupa las filas del contenido principal.</li>
+    <li><b>tfoot:</b> Agrupa las filas del pie de tabla.</li>
+</ul>
+
+<h3>Notas de uso y buenas prácticas</h3>
+
+<ul>
+    <li>Usa <b>tr</b> para crear cada fila de la tabla.</li>
+    <li>Dentro de cada tr se utilizan las etiquetas th o td.</li>
+    <li>Usa th para los encabezados y td para los datos.</li>
+    <li>Una tabla puede tener varias filas tr.</li>
+    <li>Para combinar celdas se utilizan colspan y rowspan.</li>
+</ul>
+</head>
+<body>
+
+    <h1>Lista de alumnos</h1>
+
+    <table border="2px">
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Curso</th>
+        </tr>
+
+        <tr>
+            <td>Ana</td>
+            <td>20</td>
+            <td>1º DAW</td>
+        </tr>
+
+        <tr>
+            <td>Pedro</td>
+            <td>21</td>
+            <td>1º DAW</td>
+        </tr>
+
+        <tr>
+            <td>Laura</td>
+            <td>19</td>
+            <td>1º DAW</td>
+        </tr>
+    </table>
+
+</body>
+</html>
